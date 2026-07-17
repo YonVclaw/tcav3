@@ -18,6 +18,23 @@ longDescription: |
   * A2S query on a dedicated query port, with ports allocated in blocks of 5
   * Incremental backups of `config/` and `profile/`
 
+  ## IP address and ports
+
+  Hosts with more than one IP are supported: the service is allocated a specific IP at
+  creation, and `bindAddress`, `a2s.address` and `rcon.address` are all written with that
+  IP rather than `0.0.0.0`. Binding `0.0.0.0` would claim the port on every address on the
+  box and collide with any other service using the same port on a different IP.
+
+  | Port | Default | Purpose |
+  |------|---------|---------|
+  | GamePort | 7930 | Game traffic, `bindPort` / `publicPort` |
+  | QueryPort | 7931 | Steam A2S query, the `a2s` block |
+  | RConPort | 7932 | BattlEye RCON, the `rcon` block and `beserver_x64.cfg` |
+
+  Services are spaced 5 apart, so the next server starts at 7935. Slots and the private
+  password are assigned per service and land in `serverconfig.json` as `maxPlayers` and
+  `password`.
+
   ## Console and RCON
 
   Reforger uses BattlEye RCON, which has no built-in protocol in TCAdmin v3. The console

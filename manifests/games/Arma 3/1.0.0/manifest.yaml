@@ -20,6 +20,26 @@ longDescription: |
   * Performance tuning exposed as variables (CPU count, extra threads, memory ceiling)
   * Incremental backups of the profile folder, `mpmissions/` and `keys/`
 
+  ## IP address and ports
+
+  Hosts with more than one IP are supported: the service is allocated a specific IP at
+  creation and the server binds it via `-ip=`, rather than listening on every address.
+  Slots and the private password are assigned per service and land in `server.cfg` as
+  `maxPlayers` and `password`.
+
+  Arma derives its whole port block from `-port`, so the five ports are allocated as a
+  contiguous group and only the game port is passed on the command line:
+
+  | Port | Default | Purpose |
+  |------|---------|---------|
+  | GamePort | 2302 | Game traffic, passed as `-port=` |
+  | QueryPort | 2303 | Steam A2S query — TCAdmin queries this directly |
+  | CustomPort1 | 2304 | Steam master — reserved so nothing else claims it |
+  | CustomPort2 | 2305 | VON voice — reserved so nothing else claims it |
+  | RConPort | 2306 | BattlEye RCON, written into `beserver_x64.cfg` |
+
+  Services are spaced 100 apart, so the next server starts at 2402.
+
   ## Console and RCON
 
   Arma 3 uses BattlEye RCON, which has no built-in protocol in TCAdmin v3. The console is
