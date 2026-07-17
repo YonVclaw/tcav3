@@ -1,0 +1,49 @@
+identifier: "Community.Games.Arma3"
+name: "Arma 3"
+version: "1.0.0"
+author: "TCAdmin"
+shortDescription: "Arma 3 is a 2013 open-world military tactical shooter by Bohemia Interactive. Fight across the 270 km² island of Altis and the 20 km² Stratis in a sandbox built around large-scale combined-arms combat, with a mission editor and Steam Workshop content driving most of what people play."
+longDescription: |
+  # Arma 3
+
+  Linux dedicated server config for Arma 3 (Steam app 233780).
+
+  ## Features
+
+  * Steam Workshop mod installer/uninstaller with collection support
+  * Separate client mod (`-mod=`) and server mod (`-servermod=`) lists, maintained automatically as mods are installed
+  * Workshop content is lowercased on install so `-mod=` resolves on case-sensitive filesystems
+  * Mod signature keys are collected into the server's `keys/` folder automatically
+  * Config editor for `server.cfg` covering the server identity, mission, security and
+    gameplay settings operators actually change
+  * `basic.cfg`, the difficulty profile and the BattlEye config are generated and editable as files
+  * Performance tuning exposed as variables (CPU count, extra threads, memory ceiling)
+  * Incremental backups of the profile folder, `mpmissions/` and `keys/`
+
+  ## Console and RCON
+
+  Arma 3 uses BattlEye RCON, which has no built-in protocol in TCAdmin v3. The console is
+  wired to the server's terminal output and is **read-only** — `Send Command` will not work.
+  `beserver_x64.cfg` is still generated with the service's RCON port and password, so an
+  external BattlEye RCON tool can connect. To get an in-panel console, add a
+  `CustomRconProtocol` script implementing the BattlEye protocol.
+
+  ## Instructions
+
+  * The profile folder is fixed to `A3Server`. The config editor writes to `A3Server/server.cfg`,
+    so changing `-profiles=` / `-name=` in the command line will decouple the editor from the
+    file the server actually reads.
+  * The Steam branch is set to `creatordlc`. Switch it to `public` in the game's Steam settings
+    if you do not want Creator DLC content.
+  * `verifySignatures = 2` is on by default. Unsigned mods will be rejected until their keys are
+    in `keys/` — the Workshop installer handles this for Workshop mods.
+
+icon: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107410/logo.png"
+images:
+  - "https://cdn.akamai.steamstatic.com/steam/apps/107410/ss_e9220742c6b786efc9145c58ce7b276af891e9d5.1920x1080.jpg"
+tags:
+  - "Game"
+  - "Linux"
+files:
+  - path: "Arma 3 - Linux.json"
+    type: "GameConfig"

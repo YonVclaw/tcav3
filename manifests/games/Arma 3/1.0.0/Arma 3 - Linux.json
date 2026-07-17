@@ -1,0 +1,1737 @@
+{
+  "__TCA:ExportVersion": "3.12.11.0",
+  "__TCA:ExportedAt": "2026-07-16T00:00:00.0000000Z",
+  "name": "Arma 3",
+  "shortName": "arma3",
+  "description": "",
+  "operatingSystem": "Linux",
+  "iconImage": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/107410/logo.png",
+  "backgroundImage": "https://cdn.akamai.steamstatic.com/steam/apps/107410/ss_e9220742c6b786efc9145c58ce7b276af891e9d5.1920x1080.jpg",
+  "minSlots": 1,
+  "maxSlots": 64,
+  "defaultSlots": 10,
+  "startedUntilResponding": false,
+  "startingTimeout": "00:00:00",
+  "categoryId": 1,
+  "editableExtensions": [
+    ".txt",
+    ".cfg",
+    ".json",
+    ".xml",
+    ".ini",
+    ".Arma3Profile",
+    ".sqf",
+    ".hpp"
+  ],
+  "logExtensions": [
+    "*.rpt",
+    "*.log"
+  ],
+  "queryRconProtocolConfig": {
+    "queryProtocol": "a2s",
+    "rconProtocol": "",
+    "privateRule": "password",
+    "privateRuleValue": "1",
+    "hiddenRules": []
+  },
+  "consoleConfig": {
+    "enabled": true,
+    "outputSource": "Terminal",
+    "logFile": "",
+    "inputSource": "None",
+    "printRconResponse": false,
+    "outputFilters": "",
+    "stopCommand": "",
+    "waitAfterStopCommand": 5000,
+    "screenCaptureTitleBar": false,
+    "screenCaptureQuality": 25,
+    "screenCaptureFPS": 10,
+    "screenCaptureAllowMouse": false,
+    "screenCaptureAllowKeys": false,
+    "screenCaptureMouseHardware": true
+  },
+  "ipPortAllocationConfig": {
+    "usePrimaryIpOnly": false,
+    "useDefaultPortsOnly": false,
+    "supportsIpv6": false,
+    "uniquePort": "ServerIp",
+    "customPorts": [
+      {
+        "id": "GamePort",
+        "port": 2302,
+        "expression": ""
+      },
+      {
+        "id": "QueryPort",
+        "port": 2303,
+        "expression": ""
+      },
+      {
+        "id": "RConPort",
+        "port": 2306,
+        "expression": ""
+      },
+      {
+        "id": "CustomPort1",
+        "port": 2304,
+        "expression": ""
+      },
+      {
+        "id": "CustomPort2",
+        "port": 2305,
+        "expression": ""
+      }
+    ],
+    "portIncrement": 100
+  },
+  "fileAndDirectoryConfig": {
+    "relativeExecutable": "arma3server_x64",
+    "relativeWorkingDirectory": "",
+    "autoSetupFolderName": "arma3",
+    "failOnMissingExecutable": false,
+    "externalDownloadEnable": false,
+    "externalDownloadUrl": ""
+  },
+  "steamConfig": {
+    "steamUpdate": true,
+    "appId": 233780,
+    "runAsServiceUser": true,
+    "branch": "creatordlc",
+    "storeId": 107410,
+    "extraParameters": "",
+    "steamUsername": "anonymous",
+    "steamPassword": "",
+    "steamDownloadRetries": 10,
+    "updateAfterCreateOrReinstall": true,
+    "verifyAll": true,
+    "steamTool": "DepotDownloader"
+  },
+  "gameCommandlineConfig": {
+    "privateCommandline": "",
+    "privateCustomCommandline": ""
+  },
+  "commandlineConfig": {
+    "enableSelection": true,
+    "defaultCommandline": "-ip=${IPAddress} -port=${GamePort} -cfg=A3Server/basic.cfg -config=A3Server/server.cfg -bepath=${RootDirectory}/battleye -profiles=A3Server -name=A3Server -cpuCount=${cpuCount} -exThreads=${exThreads} -maxMem=${maxMem} -noPause -noSound -world=empty ${addition}",
+    "defaultCustomCommandline": "-ip=${IPAddress} -port=${GamePort} -cfg=A3Server/basic.cfg -config=A3Server/server.cfg -bepath=${RootDirectory}/battleye -profiles=A3Server -name=A3Server -cpuCount=${cpuCount} -exThreads=${exThreads} -maxMem=${maxMem} -noPause -noSound -world=empty -mod=\"${Mods}\" -servermod=\"${ServerMods}\" ${addition}",
+    "predefinedCommandlines": []
+  },
+  "runAsConfig": {
+    "runAs": "OperatingSystemUserPerService",
+    "specificUsername": "",
+    "specificPassword": "",
+    "interactWithDesktop": true,
+    "elevated": false
+  },
+  "gameVariables": [
+    {
+      "name": "Mods",
+      "defaultValue": "",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${Mods}",
+      "editor": {
+        "id": "Mods",
+        "defaultValue": "",
+        "label": "Mods",
+        "description": "Client-side mods, ';' separated. Maintained by the Workshop installer.",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "maxLength": 0,
+        "lines": 1,
+        "denyCharacters": [],
+        "regExValidation": "",
+        "inputType": 0
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "ServerMods",
+      "defaultValue": "",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${ServerMods}",
+      "editor": {
+        "id": "ServerMods",
+        "defaultValue": "",
+        "label": "Server Mods",
+        "description": "Server-only mods, ';' separated. Maintained by the Workshop installer.",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "maxLength": 0,
+        "lines": 1,
+        "denyCharacters": [],
+        "regExValidation": "",
+        "inputType": 0
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "cpuCount",
+      "defaultValue": "4",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${cpuCount}",
+      "editor": {
+        "id": "cpuCount",
+        "defaultValue": "4",
+        "label": "CPU Count",
+        "description": "Cores the server may use",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 0,
+        "step": 1,
+        "spinner": true,
+        "minValue": 1,
+        "maxValue": 32
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "exThreads",
+      "defaultValue": "7",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${exThreads}",
+      "editor": {
+        "id": "exThreads",
+        "defaultValue": "7",
+        "label": "Extra Threads",
+        "description": "Extra threads for file ops, geometry and texture loading",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 0,
+        "step": 1,
+        "spinner": true,
+        "minValue": 0,
+        "maxValue": 7
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "maxMem",
+      "defaultValue": "4096",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${maxMem}",
+      "editor": {
+        "id": "maxMem",
+        "defaultValue": "4096",
+        "label": "Max Memory (MB)",
+        "description": "Memory ceiling in MB",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 0,
+        "step": 512,
+        "spinner": true,
+        "minValue": 1024,
+        "maxValue": 32768
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "addition",
+      "defaultValue": "",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": true,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${addition}",
+      "editor": {
+        "id": "addition",
+        "defaultValue": "",
+        "label": "Additional Parameters",
+        "description": "Appended verbatim to the command line",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "maxLength": 0,
+        "lines": 1,
+        "denyCharacters": [],
+        "regExValidation": "",
+        "inputType": 0
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "motd",
+      "defaultValue": "Welcome",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${motd}",
+      "editor": {
+        "id": "motd",
+        "defaultValue": "Welcome",
+        "label": "Message of the Day",
+        "description": "Shown to players on join",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "maxLength": 0,
+        "lines": 1,
+        "denyCharacters": [],
+        "regExValidation": "",
+        "inputType": 0
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "motdInterval",
+      "defaultValue": "30",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${motdInterval}",
+      "editor": {
+        "id": "motdInterval",
+        "defaultValue": "30",
+        "label": "MOTD Interval",
+        "description": "Seconds between messages",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 0,
+        "step": 1,
+        "spinner": true,
+        "minValue": 0,
+        "maxValue": 3600
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "missionTemplate",
+      "defaultValue": "",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${missionTemplate}",
+      "editor": {
+        "id": "missionTemplate",
+        "defaultValue": "",
+        "label": "Mission",
+        "description": "Mission template name, e.g. MyMission.Altis. Leave blank to vote in-game.",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicComboBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "items": [
+          {
+            "text": "None - use the in-game mission vote",
+            "value": ""
+          }
+        ]
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "missionDifficulty",
+      "defaultValue": "Custom",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${missionDifficulty}",
+      "editor": {
+        "id": "missionDifficulty",
+        "defaultValue": "Custom",
+        "label": "Difficulty",
+        "description": "Custom reads the Arma3Profile difficulty file",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicComboBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "items": [
+          {
+            "text": "Recruit",
+            "value": "Recruit"
+          },
+          {
+            "text": "Regular",
+            "value": "Regular"
+          },
+          {
+            "text": "Veteran",
+            "value": "Veteran"
+          },
+          {
+            "text": "Custom",
+            "value": "Custom"
+          }
+        ]
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "verifySignatures",
+      "defaultValue": "2",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${verifySignatures}",
+      "editor": {
+        "id": "verifySignatures",
+        "defaultValue": "2",
+        "label": "Verify Signatures",
+        "description": "Reject players whose mods are not signed by a key in keys/",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicComboBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "items": [
+          {
+            "text": "Off",
+            "value": "0"
+          },
+          {
+            "text": "On (v2)",
+            "value": "2"
+          }
+        ]
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "battlEye",
+      "defaultValue": "1",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${battlEye}",
+      "editor": {
+        "id": "battlEye",
+        "defaultValue": "1",
+        "label": "BattlEye",
+        "description": "Enable BattlEye anti-cheat",
+        "required": false,
+        "valueType": "bool",
+        "requiredMessage": "",
+        "controlType": "DynamicCheckBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "checkedValue": "1",
+        "uncheckedValue": "0"
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "persistent",
+      "defaultValue": "1",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${persistent}",
+      "editor": {
+        "id": "persistent",
+        "defaultValue": "1",
+        "label": "Persistent",
+        "description": "Keep the mission running with no players",
+        "required": false,
+        "valueType": "bool",
+        "requiredMessage": "",
+        "controlType": "DynamicCheckBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "checkedValue": "1",
+        "uncheckedValue": "0"
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "kickDuplicate",
+      "defaultValue": "1",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${kickDuplicate}",
+      "editor": {
+        "id": "kickDuplicate",
+        "defaultValue": "1",
+        "label": "Kick Duplicate IDs",
+        "description": "",
+        "required": false,
+        "valueType": "bool",
+        "requiredMessage": "",
+        "controlType": "DynamicCheckBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "checkedValue": "1",
+        "uncheckedValue": "0"
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "disableVoN",
+      "defaultValue": "0",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${disableVoN}",
+      "editor": {
+        "id": "disableVoN",
+        "defaultValue": "0",
+        "label": "Disable Voice (VoN)",
+        "description": "",
+        "required": false,
+        "valueType": "bool",
+        "requiredMessage": "",
+        "controlType": "DynamicCheckBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "checkedValue": "1",
+        "uncheckedValue": "0"
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "vonCodecQuality",
+      "defaultValue": "10",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${vonCodecQuality}",
+      "editor": {
+        "id": "vonCodecQuality",
+        "defaultValue": "10",
+        "label": "Voice Codec Quality",
+        "description": "1-10 narrowband, 11-20 wideband, 21-30 ultrawideband",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 0,
+        "step": 1,
+        "spinner": true,
+        "minValue": 1,
+        "maxValue": 30
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "voteThreshold",
+      "defaultValue": "0.66",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${voteThreshold}",
+      "editor": {
+        "id": "voteThreshold",
+        "defaultValue": "0.66",
+        "label": "Vote Threshold",
+        "description": "Share of players needed to pass a vote",
+        "required": false,
+        "valueType": "double",
+        "requiredMessage": "",
+        "controlType": "DynamicNumericTextBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "decimals": 2,
+        "step": 0.01,
+        "spinner": true,
+        "minValue": 0,
+        "maxValue": 1
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    },
+    {
+      "name": "timeStampFormat",
+      "defaultValue": "short",
+      "required": false,
+      "requiredMessage": "",
+      "scriptParameter": false,
+      "commandlineParameter": false,
+      "saveScriptParameter": false,
+      "syncCommandlineParameter": false,
+      "template": "${timeStampFormat}",
+      "editor": {
+        "id": "timeStampFormat",
+        "defaultValue": "short",
+        "label": "Log Timestamp Format",
+        "description": "",
+        "required": false,
+        "valueType": "string",
+        "requiredMessage": "",
+        "controlType": "DynamicComboBox",
+        "sm": 6,
+        "xs": 12,
+        "requiresAnyVisible": [],
+        "items": [
+          {
+            "text": "None",
+            "value": "none"
+          },
+          {
+            "text": "Short",
+            "value": "short"
+          },
+          {
+            "text": "Full",
+            "value": "full"
+          }
+        ]
+      },
+      "createdDate": "2026-07-16T00:00:00",
+      "metadata": {},
+      "variableRoles": []
+    }
+  ],
+  "configFiles": [
+    {
+      "id": 1,
+      "relativePath": "A3Server/server.cfg",
+      "description": "General Server Config",
+      "template": "//\n// server.cfg - https://community.bistudio.com/wiki/Arma_3:_Server_Config_File\n//\n\n// GLOBAL SETTINGS\nhostname                    = \"${Hostname}\";\npassword                    = \"${PrivatePassword}\";\npasswordAdmin               = \"${RconPassword}\";\nserverCommandPassword       = \"${RconPassword}\";\nlogFile                     = \"server.log\";\nsteamProtocolMaxDataSize    = 1024;\n\nverifySignatures            = ${verifySignatures};\nequalModRequired            = 0;\nBattlEye                    = ${battlEye};\n\n// WELCOME MESSAGE (\"message of the day\")\nmotd[] =\n{\n\t\"${motd}\"\n};\nmotdInterval                = ${motdInterval};\n\n// JOINING RULES\nmaxPlayers                  = ${Slots};\nkickDuplicate               = ${kickDuplicate};\n\n// VOTING\nvoteMissionPlayers          = 1;\nvoteThreshold               = ${voteThreshold};\nallowedVoteCmds[]           =\n{\n\t// {command, preinit, postinit, threshold}\n\t{\"admin\", false, false},\n\t{\"kick\", false, true, 0.51},\n\t{\"missions\", false, false},\n\t{\"mission\", false, false},\n\t{\"restart\", false, false},\n\t{\"reassign\", false, false}\n};\n\n// MISSIONS CYCLE\nclass Missions\n{\n\tclass Mission1\n\t{\n\t\ttemplate   = \"${missionTemplate}\";\n\t\tdifficulty = \"${missionDifficulty}\";\n\t};\n};\nmissionWhitelist[]          = {};\nforcedDifficulty            = \"${missionDifficulty}\";\n\n// INGAME SETTINGS\ndisableVoN                  = ${disableVoN};\nvonCodecQuality             = ${vonCodecQuality};\npersistent                  = ${persistent};\ntimeStampFormat             = \"${timeStampFormat}\";\n\n// FILE EXTENSIONS\nallowedLoadFileExtensions[]       = {\"ogg\",\"hpp\",\"sqs\",\"sqf\",\"fsm\",\"cpp\",\"paa\",\"txt\",\"xml\",\"inc\",\"ext\",\"sqm\",\"ods\",\"fxy\",\"lip\",\"csv\",\"kb\",\"bik\",\"bikb\",\"html\",\"htm\",\"biedi\",\"ini\",\"b64\"};\nallowedPreprocessFileExtensions[] = {\"oog\",\"hpp\",\"sqs\",\"sqf\",\"fsm\",\"cpp\",\"paa\",\"txt\",\"xml\",\"inc\",\"ext\",\"sqm\",\"ods\",\"fxy\",\"lip\",\"csv\",\"kb\",\"bik\",\"bikb\",\"html\",\"htm\",\"biedi\",\"b64\"};\nallowedHTMLLoadExtensions[]       = {\"htm\",\"html\",\"xml\",\"txt\"};\n\n// SCRIPTING ISSUES\nonUserConnected             = \"\";\nonUserDisconnected          = \"\";\ndoubleIdDetected            = \"\";\n\n// SIGNATURE VERIFICATION\nonUnsignedData              = \"kick (_this select 0)\";\nonHackedData                = \"kick (_this select 0)\";\nonDifferentData             = \"kick (_this select 0)\";\n\nheadlessClients[]           = {};\nlocalClient[]               = {};\n",
+      "order": 0,
+      "enableEditor": true,
+      "editor": [
+        {
+          "id": "Header_1",
+          "label": "Server",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicHeader",
+          "sm": 12,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "Hostname",
+          "defaultValue": "",
+          "label": "Server Name",
+          "description": "Name shown in the server browser",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "maxLength": 0,
+          "lines": 1,
+          "denyCharacters": [],
+          "regExValidation": "",
+          "inputType": 0
+        },
+        {
+          "id": "PrivatePassword",
+          "defaultValue": "",
+          "label": "Password",
+          "description": "Set to make the server private",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "maxLength": 0,
+          "lines": 1,
+          "denyCharacters": [],
+          "regExValidation": "",
+          "inputType": 0
+        },
+        {
+          "id": "RconPassword",
+          "defaultValue": "",
+          "label": "Admin Password",
+          "description": "Used for #login and BattlEye RCON",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "maxLength": 0,
+          "lines": 1,
+          "denyCharacters": [],
+          "regExValidation": "",
+          "inputType": 0
+        },
+        {
+          "id": "motd",
+          "defaultValue": "Welcome",
+          "label": "Message of the Day",
+          "description": "Shown to players on join",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "maxLength": 0,
+          "lines": 1,
+          "denyCharacters": [],
+          "regExValidation": "",
+          "inputType": 0
+        },
+        {
+          "id": "motdInterval",
+          "defaultValue": "30",
+          "label": "MOTD Interval",
+          "description": "Seconds between messages",
+          "required": false,
+          "valueType": "double",
+          "requiredMessage": "",
+          "controlType": "DynamicNumericTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "decimals": 0,
+          "step": 1,
+          "spinner": true,
+          "minValue": 0,
+          "maxValue": 3600
+        },
+        {
+          "id": "LineBreak_7",
+          "label": "",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicLineBreak",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "Header_8",
+          "label": "Mission",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicHeader",
+          "sm": 12,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "missionTemplate",
+          "defaultValue": "",
+          "label": "Mission",
+          "description": "Mission template name, e.g. MyMission.Altis. Leave blank to vote in-game.",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicComboBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "items": [
+            {
+              "text": "None - use the in-game mission vote",
+              "value": ""
+            }
+          ]
+        },
+        {
+          "id": "missionDifficulty",
+          "defaultValue": "Custom",
+          "label": "Difficulty",
+          "description": "Custom reads the Arma3Profile difficulty file",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicComboBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "items": [
+            {
+              "text": "Recruit",
+              "value": "Recruit"
+            },
+            {
+              "text": "Regular",
+              "value": "Regular"
+            },
+            {
+              "text": "Veteran",
+              "value": "Veteran"
+            },
+            {
+              "text": "Custom",
+              "value": "Custom"
+            }
+          ]
+        },
+        {
+          "id": "LineBreak_11",
+          "label": "",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicLineBreak",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "Header_12",
+          "label": "Security",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicHeader",
+          "sm": 12,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "verifySignatures",
+          "defaultValue": "2",
+          "label": "Verify Signatures",
+          "description": "Reject players whose mods are not signed by a key in keys/",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicComboBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "items": [
+            {
+              "text": "Off",
+              "value": "0"
+            },
+            {
+              "text": "On (v2)",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "id": "battlEye",
+          "defaultValue": "1",
+          "label": "BattlEye",
+          "description": "Enable BattlEye anti-cheat",
+          "required": false,
+          "valueType": "bool",
+          "requiredMessage": "",
+          "controlType": "DynamicCheckBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "checkedValue": "1",
+          "uncheckedValue": "0"
+        },
+        {
+          "id": "kickDuplicate",
+          "defaultValue": "1",
+          "label": "Kick Duplicate IDs",
+          "description": "",
+          "required": false,
+          "valueType": "bool",
+          "requiredMessage": "",
+          "controlType": "DynamicCheckBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "checkedValue": "1",
+          "uncheckedValue": "0"
+        },
+        {
+          "id": "LineBreak_16",
+          "label": "",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicLineBreak",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "Header_17",
+          "label": "Gameplay",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "Value is required",
+          "controlType": "DynamicHeader",
+          "sm": 12,
+          "xs": 12,
+          "requiresAnyVisible": []
+        },
+        {
+          "id": "persistent",
+          "defaultValue": "1",
+          "label": "Persistent",
+          "description": "Keep the mission running with no players",
+          "required": false,
+          "valueType": "bool",
+          "requiredMessage": "",
+          "controlType": "DynamicCheckBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "checkedValue": "1",
+          "uncheckedValue": "0"
+        },
+        {
+          "id": "disableVoN",
+          "defaultValue": "0",
+          "label": "Disable Voice (VoN)",
+          "description": "",
+          "required": false,
+          "valueType": "bool",
+          "requiredMessage": "",
+          "controlType": "DynamicCheckBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "checkedValue": "1",
+          "uncheckedValue": "0"
+        },
+        {
+          "id": "vonCodecQuality",
+          "defaultValue": "10",
+          "label": "Voice Codec Quality",
+          "description": "1-10 narrowband, 11-20 wideband, 21-30 ultrawideband",
+          "required": false,
+          "valueType": "double",
+          "requiredMessage": "",
+          "controlType": "DynamicNumericTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "decimals": 0,
+          "step": 1,
+          "spinner": true,
+          "minValue": 1,
+          "maxValue": 30
+        },
+        {
+          "id": "voteThreshold",
+          "defaultValue": "0.66",
+          "label": "Vote Threshold",
+          "description": "Share of players needed to pass a vote",
+          "required": false,
+          "valueType": "double",
+          "requiredMessage": "",
+          "controlType": "DynamicNumericTextBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "decimals": 2,
+          "step": 0.01,
+          "spinner": true,
+          "minValue": 0,
+          "maxValue": 1
+        },
+        {
+          "id": "timeStampFormat",
+          "defaultValue": "short",
+          "label": "Log Timestamp Format",
+          "description": "",
+          "required": false,
+          "valueType": "string",
+          "requiredMessage": "",
+          "controlType": "DynamicComboBox",
+          "sm": 6,
+          "xs": 12,
+          "requiresAnyVisible": [],
+          "items": [
+            {
+              "text": "None",
+              "value": "none"
+            },
+            {
+              "text": "Short",
+              "value": "short"
+            },
+            {
+              "text": "Full",
+              "value": "full"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "relativePath": "A3Server/basic.cfg",
+      "description": "Bandwidth Config",
+      "template": "language=\"English\";\nadapter=-1;\nMinBandwidth=1097152;\nMaxBandwidth=25000000;\nMaxMsgSend=384;\nMaxSizeGuaranteed=512;\nMaxSizeNonguaranteed=256;\nMinErrorToSendNear=0.019999999;\nMinErrorToSend=0.0039999999;\nMaxCustomFileSize=100000;\nWindowed=0;\n3D_Performance=1;\nResolution_W=800;\nResolution_H=600;\n",
+      "order": 1,
+      "enableEditor": false,
+      "editor": []
+    },
+    {
+      "id": 3,
+      "relativePath": "A3Server/Users/A3Server/A3Server.Arma3Profile",
+      "description": "Difficulty Profile",
+      "template": "difficulty=\"Custom\";\nclass DifficultyPresets\n{\n\tclass CustomDifficulty\n\t{\n\t\tclass Options\n\t\t{\n\t\t\tgroupIndicators=0;\n\t\t\tfriendlyTags=0;\n\t\t\tenemyTags=0;\n\t\t\tdetectedMines=0;\n\t\t\tcommands=1;\n\t\t\twaypoints=2;\n\t\t\tweaponInfo=1;\n\t\t\tstanceIndicator=1;\n\t\t\treducedDamage=0;\n\t\t\tstaminaBar=0;\n\t\t\tweaponCrosshair=0;\n\t\t\tvisionAid=0;\n\t\t\tthirdPersonView=1;\n\t\t\tcameraShake=0;\n\t\t\tscoreTable=0;\n\t\t\tdeathMessages=0;\n\t\t\tvonID=1;\n\t\t\tmapContent=0;\n\t\t\tautoReport=0;\n\t\t\tmultipleSaves=0;\n\t\t};\n\t\taiLevelPreset=1;\n\t};\n};\nversion=1;\nblood=1;\nsingleVoice=0;\ngamma=1;\nbrightness=1;\nsceneComplexity=400000;\nshadowZDistance=100;\nviewDistance=1000;\npreferredObjectViewDistance=800;\npipViewDistance=500;\nterrainGrid=25;\nvolumeCD=5;\nvolumeFX=5;\nvolumeSpeech=5;\nvolumeVoN=10;\nvonRecThreshold=0.029999999;\nvolumeMapDucking=1;\n",
+      "order": 2,
+      "enableEditor": false,
+      "editor": []
+    },
+    {
+      "id": 4,
+      "relativePath": "battleye/beserver_x64.cfg",
+      "description": "BattlEye Config - stop the server before editing.",
+      "template": "RConPort ${RConPort}\nRConPassword ${RconPassword}\nRConIP ${IPAddress}\n",
+      "order": 3,
+      "enableEditor": false,
+      "editor": []
+    }
+  ],
+  "fileSystemPermissions": [
+    {
+      "roleId": 2,
+      "rootPermission": {
+        "permissionMode": "Basic",
+        "defaultPermissions": "Write, Read, Delete",
+        "skipListingSecurityCheck": false,
+        "additionalPermissions": []
+      }
+    },
+    {
+      "roleId": 3,
+      "rootPermission": {
+        "permissionMode": "Basic",
+        "defaultPermissions": "Write, Read, Delete",
+        "skipListingSecurityCheck": false,
+        "additionalPermissions": []
+      }
+    }
+  ],
+  "gamesScripts": [
+    {
+      "script": {
+        "allGames": false,
+        "global": false,
+        "scriptEngine": "Batch",
+        "operatingSystem": [
+          "Linux"
+        ],
+        "scriptEvents": [
+          "BeforeServiceStarted"
+        ],
+        "name": "Prepare Linux server directories",
+        "description": "Stage steamclient.so and create the profile, BattlEye, keys and mission folders",
+        "code": "# Arma's Linux server loads steamclient.so from the working directory.\nif [ -f linux64/steamclient.so ]; then cp -f linux64/steamclient.so .; fi\nmkdir -p A3Server/Users/A3Server\nmkdir -p battleye\nmkdir -p keys\nmkdir -p mpmissions\nif [ -f arma3server_x64 ]; then chmod +x arma3server_x64; fi\n",
+        "runImpersonated": false,
+        "stopService": false,
+        "ignoreErrors": true,
+        "order": 0,
+        "icon": "",
+        "scriptInputVariables": [],
+        "scriptRoles": [],
+        "editor": [],
+        "identifier": "2a19368c-2dd4-5638-9851-e2d26265e0f1"
+      }
+    },
+    {
+      "script": {
+        "allGames": false,
+        "global": false,
+        "scriptEngine": "IronPython3",
+        "operatingSystem": [
+          "Linux"
+        ],
+        "scriptEvents": [
+          "AfterServiceCreated"
+        ],
+        "name": "Clear workshop mod variables",
+        "description": "Reset Mods/ServerMods on a fresh service",
+        "code": "ThisService.Variables[\"ServerMods\"] = \"\"\nThisService.Variables[\"Mods\"] = \"\"\nThisService.Save()\n",
+        "runImpersonated": false,
+        "stopService": false,
+        "ignoreErrors": false,
+        "order": 0,
+        "icon": "",
+        "scriptInputVariables": [],
+        "scriptRoles": [],
+        "editor": [],
+        "identifier": "ec986160-4601-519c-9be6-866a9551ac3c"
+      }
+    },
+    {
+      "script": {
+        "allGames": false,
+        "global": false,
+        "scriptEngine": "IronPython3",
+        "operatingSystem": [
+          "Linux"
+        ],
+        "scriptEvents": [
+          "AfterCustomModInstalled"
+        ],
+        "name": "Configure mod on install",
+        "description": "Move the Workshop mod to @modname, lowercase it for Linux and collect its keys",
+        "code": "import clr\nimport re\nfrom System import Array, String\nfrom System.IO import File, Path, Directory, SearchOption\n\nservertag = \"Server\"\nservermods = \"\"\nmods = \"\"\n\n# Derive a safe @ModName from the Workshop title, falling back to the file id.\nModName = \"\"\nif len(FileTitle) != 0:\n    y = []\n    for ch in FileTitle:\n        if re.search(r\"[a-zA-Z0-9 \\]\\[_'+-]\", ch):\n            y.append(ch)\n        else:\n            y.append(\"\")\n    ModName = \"\".join(y).replace(\"  \", \" \").replace(\" \", \"_\").strip()\nelse:\n    ModName = FileId\n\nif ModName == \"\":\n    ModName = FileId\n\n# Linux: -mod= lookups are case-sensitive, so normalise everything to lowercase.\nModName = ModName.lower()\n\nif ThisService.Variables.HasValue(\"ServerMods\"):\n    servermods = ThisService.Variables[\"ServerMods\"]\nif ThisService.Variables.HasValue(\"Mods\"):\n    mods = ThisService.Variables[\"Mods\"]\n\nif Array.IndexOf(TagsArray, servertag) == -1:\n    ThisService.Variables[\"Mods\"] = String.Format(\"@{0}\", ModName) + \";\" + mods\nelse:\n    ThisService.Variables[\"ServerMods\"] = String.Format(\"@{0}\", ModName) + \";\" + servermods\n\n# Move the downloaded folder into place as @ModName\nmodfolder = Path.Combine(ThisService.RootDirectory, String.Format(\"@{0}\", ModName))\nif Directory.Exists(modfolder):\n    Directory.Delete(modfolder, True)\nDirectory.Move(InstallPath, modfolder)\n\n# Lowercase every directory and file inside the mod so addons/ and *.pbo resolve.\nfor d in Directory.GetDirectories(modfolder, \"*\", SearchOption.AllDirectories):\n    lower = Path.Combine(Path.GetDirectoryName(d), Path.GetFileName(d).lower())\n    if d != lower and not Directory.Exists(lower):\n        Directory.Move(d, lower)\nfor f in Directory.GetFiles(modfolder, \"*\", SearchOption.AllDirectories):\n    lower = Path.Combine(Path.GetDirectoryName(f), Path.GetFileName(f).lower())\n    if f != lower and not File.Exists(lower):\n        File.Move(f, lower)\n\n# Collect signature keys into the server's keys folder\nrootkeys = Path.Combine(ThisService.RootDirectory, \"keys\")\nDirectory.CreateDirectory(rootkeys)\nfor keydir in [\"keys\", \"key\"]:\n    modkeys = Path.Combine(modfolder, keydir)\n    if Directory.Exists(modkeys):\n        for f in Directory.GetFiles(modkeys, \"*\", SearchOption.AllDirectories):\n            keyfile = Path.Combine(rootkeys, Path.GetFileName(f))\n            if File.Exists(keyfile):\n                File.Delete(keyfile)\n            File.Move(f, keyfile)\n\nThisService.Save()\nThisService.Configure()\n",
+        "runImpersonated": false,
+        "stopService": false,
+        "ignoreErrors": false,
+        "order": 0,
+        "icon": "",
+        "scriptInputVariables": [],
+        "scriptRoles": [],
+        "editor": [],
+        "identifier": "f159f33c-16ed-5fe5-be3d-a980eb873740"
+      }
+    },
+    {
+      "script": {
+        "allGames": false,
+        "global": false,
+        "scriptEngine": "IronPython3",
+        "operatingSystem": [
+          "Linux"
+        ],
+        "scriptEvents": [
+          "AfterCustomModUninstalled"
+        ],
+        "name": "Configure mod on uninstall",
+        "description": "Drop @modname from the mod variables and delete its folder",
+        "code": "import clr\nimport re\nfrom System import String\nfrom System.IO import Path, Directory\n\nservermods = \"\"\nmods = \"\"\n\nModName = \"\"\nif len(FileTitle) != 0:\n    y = []\n    for ch in FileTitle:\n        if re.search(r\"[a-zA-Z0-9 \\]\\[_'+-]\", ch):\n            y.append(ch)\n        else:\n            y.append(\"\")\n    ModName = \"\".join(y).replace(\"  \", \" \").replace(\" \", \"_\").strip()\nelse:\n    ModName = FileId\n\nif ModName == \"\":\n    ModName = FileId\n\nModName = ModName.lower()\n\nif ThisService.Variables.HasValue(\"ServerMods\"):\n    servermods = ThisService.Variables[\"ServerMods\"]\nif ThisService.Variables.HasValue(\"Mods\"):\n    mods = ThisService.Variables[\"Mods\"]\n\nThisService.Variables[\"ServerMods\"] = servermods.replace(String.Format(\"@{0};\", ModName), \"\")\nThisService.Variables[\"Mods\"] = mods.replace(String.Format(\"@{0};\", ModName), \"\")\n\nmodfolder = Path.Combine(ThisService.RootDirectory, String.Format(\"@{0}\", ModName))\nif Directory.Exists(modfolder):\n    Directory.Delete(modfolder, True)\n\nThisService.Save()\nThisService.Configure()\n",
+        "runImpersonated": false,
+        "stopService": false,
+        "ignoreErrors": false,
+        "order": 0,
+        "icon": "",
+        "scriptInputVariables": [],
+        "scriptRoles": [],
+        "editor": [],
+        "identifier": "3a4bd09a-646e-5d71-bb0c-6e6f162d6ee5"
+      }
+    }
+  ],
+  "customModProviderConfigs": [
+    {
+      "providerId": 1,
+      "gameId": 0,
+      "enabled": false,
+      "configuration": {}
+    },
+    {
+      "providerId": 2,
+      "gameId": 0,
+      "enabled": true,
+      "configuration": {
+        "AllowCollections": true,
+        "ShowDescription": true,
+        "ShowAuthorAndRating": true,
+        "Private.UseSteamAPI": false,
+        "Private.OverrideApiKey": ""
+      }
+    },
+    {
+      "providerId": 3,
+      "gameId": 0,
+      "enabled": false,
+      "configuration": {}
+    },
+    {
+      "providerId": 4,
+      "gameId": 0,
+      "enabled": false,
+      "configuration": {}
+    }
+  ],
+  "gamesCustomLinks": [],
+  "updates": [],
+  "createdDate": "2026-07-16T00:00:00",
+  "metadata": {},
+  "backupConfig": {
+    "enabled": true,
+    "backupType": "Incremental",
+    "compressBackup": true,
+    "includedPaths": [
+      "A3Server/**/",
+      "mpmissions/**/",
+      "keys/**/"
+    ],
+    "maxBackupCount": 5
+  },
+  "rolePermissions": [
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "CpuStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "FileManager",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "FTP",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "LiveStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Logs",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "MemoryStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "PlayerStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Reinstall",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "SteamUpdate",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Console",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-Extract",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-SendCommand",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-DeleteFolder",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "ServiceActivity",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-DeleteFile",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-CreateFile",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Backups",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Control",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-WebRequest",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "ScheduledTasks",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "ConfigFiles",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "KillService",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-FtpUpload",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "CustomScripts",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "ServiceSettings",
+      "moduleData": "",
+      "granted": false
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-Compress",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-ServiceControl",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 2,
+      "module": "BpFeature",
+      "permission": "Block-DiscordWebhook",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "CpuStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "FileManager",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "FTP",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "LiveStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Logs",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "MemoryStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "PlayerStats",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Reinstall",
+      "moduleData": "",
+      "granted": false
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "SteamUpdate",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Console",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-Extract",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-SendCommand",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-DeleteFolder",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "ServiceActivity",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-DeleteFile",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-CreateFile",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Backups",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Control",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-WebRequest",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "ScheduledTasks",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "ConfigFiles",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "KillService",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-FtpUpload",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "CustomScripts",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "ServiceSettings",
+      "moduleData": "",
+      "granted": false
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-Compress",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-ServiceControl",
+      "moduleData": "",
+      "granted": true
+    },
+    {
+      "roleId": 3,
+      "module": "BpFeature",
+      "permission": "Block-DiscordWebhook",
+      "moduleData": "",
+      "granted": true
+    }
+  ],
+  "mods": [],
+  "queryMonitoringConfig": {
+    "enabled": false,
+    "checkInterval": "00:03:00",
+    "startupGracePeriod": "00:10:00",
+    "retryDelay": "00:00:30",
+    "failureThreshold": 3,
+    "failureAction": "Restart",
+    "maxFailureAction": "Disable",
+    "logActivityOnFailure": true,
+    "slotDetectionEnabled": false,
+    "slotDetectionAction": "None",
+    "additionalAllowedSlots": 0,
+    "privateDetectionEnabled": false,
+    "privateDetectionAction": "None",
+    "brandDetectionEnabled": false,
+    "brandDetectionAction": "None",
+    "brandedText": "",
+    "brandedTextAtEnd": true,
+    "brandedTextAddSpace": true,
+    "brandRegex": "",
+    "brandRegexCaseInsensitive": true,
+    "rules": []
+  },
+  "fastDLConfig": {
+    "enabled": false,
+    "relativeRoot": "",
+    "urlExpression": "",
+    "includePatterns": [],
+    "excludePatterns": [],
+    "syncOnServiceCreate": false,
+    "autoSyncOnFileChange": false,
+    "compression": "None",
+    "requiresHttps": false,
+    "stripPaths": []
+  },
+  "environmentVariables": [
+    {
+      "id": 1,
+      "blueprintId": 0,
+      "name": "LD_LIBRARY_PATH",
+      "value": "${RootDirectory}",
+      "valueType": "Template"
+    }
+  ]
+}

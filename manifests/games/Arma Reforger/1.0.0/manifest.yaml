@@ -1,0 +1,55 @@
+identifier: "Community.Games.ArmaReforger"
+name: "Arma Reforger"
+version: "1.0.0"
+author: "TCAdmin"
+shortDescription: "Arma Reforger is Bohemia Interactive's 2022 military sandbox and the first title built on the Enfusion engine. Set on the Cold War island of Everon, it pairs the Conflict and Game Master modes with cross-platform play and an in-engine Workshop."
+longDescription: |
+  # Arma Reforger
+
+  Linux dedicated server config for Arma Reforger (Steam app 1874900).
+
+  ## Features
+
+  * Full config editor for `serverconfig.json` — server name, passwords, scenario,
+    view distances, VON, and the operating block, grouped the way the settings appear
+    in Bohemia's config
+  * Scenario picker preloaded with the eight shipped scenarios (Conflict, Game Master,
+    Combat Ops, Tutorial)
+  * A2S query on a dedicated query port, with ports allocated in blocks of 5
+  * Incremental backups of `config/` and `profile/`
+
+  ## Console and RCON
+
+  Reforger uses BattlEye RCON, which has no built-in protocol in TCAdmin v3. The console
+  shows the server's terminal output and is **read-only** — `Send Command` will not work.
+  `serverconfig.json` and `beserver_x64.cfg` are both generated with the service's RCON
+  port and password, so an external BattlEye RCON tool can connect. An in-panel console
+  needs a `CustomRconProtocol` script implementing the BattlEye protocol.
+
+  ## Mods
+
+  Reforger mods come from Bohemia's own Workshop, not the Steam Workshop, so no mod
+  provider is enabled. Add mods to the `mods` array in `serverconfig.json`:
+
+      "mods": [
+          { "modId": "5965550F24A0C152", "name": "Example Mod", "version": "1.0.0" }
+      ]
+
+  The server downloads them itself on start.
+
+  ## Instructions
+
+  * `Cross Platform` must stay enabled for console players to join, and it requires
+    `PLATFORM_XBL` in `supportedPlatforms`.
+  * `Mission Header` takes raw JSON and is inserted inside `missionHeader { }` —
+    leave it blank unless you know the scenario reads it.
+
+icon: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1874880/logo.png"
+images:
+  - "https://cdn.akamai.steamstatic.com/steam/apps/1874880/ss_d48b55e982e7454aeb50f73a018dc310227b736c.1920x1080.jpg"
+tags:
+  - "Game"
+  - "Linux"
+files:
+  - path: "Arma Reforger - Linux.json"
+    type: "GameConfig"

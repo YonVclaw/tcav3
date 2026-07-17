@@ -1,0 +1,726 @@
+{
+  "__TCA:ExportVersion": "3.12.11.0",
+  "__TCA:ExportedAt": "2026-07-16T05:06:31.5230089Z",
+  "themeId": 0,
+  "name": "Ghosts of Battle",
+  "titlePrefix": "GhostFA - ",
+  "titlePostfix": "",
+  "isDefault": false,
+  "isEnabled": true,
+  "lightPalette": {
+    "consoleBackground": {
+      "r": 250,
+      "g": 249,
+      "b": 245,
+      "a": 255
+    },
+    "consoleForeground": {
+      "r": 40,
+      "g": 42,
+      "b": 45,
+      "a": 255
+    },
+    "consoleCursor": {
+      "r": 179,
+      "g": 58,
+      "b": 42,
+      "a": 255
+    },
+    "consoleSelection": {
+      "r": 224,
+      "g": 190,
+      "b": 184,
+      "a": 255
+    },
+    "consoleBlack": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 255
+    },
+    "consoleRed": {
+      "r": 179,
+      "g": 58,
+      "b": 42,
+      "a": 255
+    },
+    "consoleGreen": {
+      "r": 82,
+      "g": 112,
+      "b": 66,
+      "a": 255
+    },
+    "consoleYellow": {
+      "r": 154,
+      "g": 132,
+      "b": 58,
+      "a": 255
+    },
+    "consoleBlue": {
+      "r": 58,
+      "g": 96,
+      "b": 124,
+      "a": 255
+    },
+    "consoleMagenta": {
+      "r": 140,
+      "g": 70,
+      "b": 110,
+      "a": 255
+    },
+    "consoleCyan": {
+      "r": 58,
+      "g": 124,
+      "b": 124,
+      "a": 255
+    },
+    "consoleWhite": {
+      "r": 85,
+      "g": 85,
+      "b": 85,
+      "a": 255
+    },
+    "black": {
+      "r": 24,
+      "g": 26,
+      "b": 28,
+      "a": 255
+    },
+    "white": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "primary": {
+      "r": 179,
+      "g": 58,
+      "b": 42,
+      "a": 255
+    },
+    "primaryContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "secondary": {
+      "r": 122,
+      "g": 108,
+      "b": 62,
+      "a": 255
+    },
+    "secondaryContrastText": {
+      "r": 245,
+      "g": 244,
+      "b": 238,
+      "a": 255
+    },
+    "tertiary": {
+      "r": 92,
+      "g": 102,
+      "b": 92,
+      "a": 255
+    },
+    "tertiaryContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "info": {
+      "r": 62,
+      "g": 108,
+      "b": 140,
+      "a": 255
+    },
+    "infoContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "success": {
+      "r": 82,
+      "g": 112,
+      "b": 66,
+      "a": 255
+    },
+    "successContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "warning": {
+      "r": 186,
+      "g": 138,
+      "b": 46,
+      "a": 255
+    },
+    "warningContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "error": {
+      "r": 229,
+      "g": 57,
+      "b": 53,
+      "a": 255
+    },
+    "errorContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "dark": {
+      "r": 45,
+      "g": 48,
+      "b": 51,
+      "a": 255
+    },
+    "darkContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "textPrimary": {
+      "r": 40,
+      "g": 42,
+      "b": 45,
+      "a": 255
+    },
+    "textSecondary": {
+      "r": 40,
+      "g": 42,
+      "b": 45,
+      "a": 150
+    },
+    "textDisabled": {
+      "r": 40,
+      "g": 42,
+      "b": 45,
+      "a": 96
+    },
+    "actionDefault": {
+      "r": 40,
+      "g": 42,
+      "b": 45,
+      "a": 150
+    },
+    "actionDisabled": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 66
+    },
+    "actionDisabledBackground": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 30
+    },
+    "background": {
+      "r": 240,
+      "g": 239,
+      "b": 234,
+      "a": 255
+    },
+    "backgroundGray": {
+      "r": 233,
+      "g": 232,
+      "b": 226,
+      "a": 255
+    },
+    "surface": {
+      "r": 250,
+      "g": 249,
+      "b": 245,
+      "a": 255
+    },
+    "drawerBackground": {
+      "r": 36,
+      "g": 39,
+      "b": 42,
+      "a": 255
+    },
+    "drawerText": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 180
+    },
+    "drawerIcon": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 230
+    },
+    "appbarBackground": {
+      "r": 36,
+      "g": 39,
+      "b": 42,
+      "a": 255
+    },
+    "appbarText": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 230
+    },
+    "linesDefault": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 30
+    },
+    "linesInputs": {
+      "r": 160,
+      "g": 158,
+      "b": 150,
+      "a": 255
+    },
+    "tableLines": {
+      "r": 214,
+      "g": 212,
+      "b": 204,
+      "a": 255
+    },
+    "tableStriped": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 8
+    },
+    "tableHover": {
+      "r": 179,
+      "g": 58,
+      "b": 42,
+      "a": 18
+    },
+    "divider": {
+      "r": 214,
+      "g": 212,
+      "b": 204,
+      "a": 255
+    },
+    "dividerLight": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 204
+    },
+    "skeleton": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 28
+    },
+    "primaryDarken": "rgb(143,46,34)",
+    "primaryLighten": "rgb(201,84,68)",
+    "secondaryDarken": "rgb(96,84,46)",
+    "secondaryLighten": "rgb(150,134,82)",
+    "tertiaryDarken": "rgb(72,80,72)",
+    "tertiaryLighten": "rgb(118,128,118)",
+    "infoDarken": "rgb(46,84,112)",
+    "infoLighten": "rgb(88,138,172)",
+    "successDarken": "rgb(62,88,50)",
+    "successLighten": "rgb(108,142,90)",
+    "warningDarken": "rgb(152,110,32)",
+    "warningLighten": "rgb(212,168,80)",
+    "errorDarken": "rgb(198,40,36)",
+    "errorLighten": "rgb(239,110,106)",
+    "borderOpacity": 1,
+    "hoverOpacity": 0.06,
+    "rippleOpacity": 0.1,
+    "rippleOpacitySecondary": 0.2,
+    "grayDefault": "#9E9C94",
+    "grayLight": "#BDBBB2",
+    "grayLighter": "#E0DED6",
+    "grayDark": "#75736B",
+    "grayDarker": "#61605A",
+    "overlayDark": "rgba(24,26,28,0.4980392156862745)",
+    "overlayLight": "rgba(255,255,255,0.4980392156862745)"
+  },
+  "darkPalette": {
+    "black": {
+      "r": 18,
+      "g": 20,
+      "b": 22,
+      "a": 255
+    },
+    "primary": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 255
+    },
+    "info": {
+      "r": 108,
+      "g": 156,
+      "b": 188,
+      "a": 255
+    },
+    "success": {
+      "r": 122,
+      "g": 158,
+      "b": 96,
+      "a": 255
+    },
+    "warning": {
+      "r": 208,
+      "g": 162,
+      "b": 62,
+      "a": 255
+    },
+    "error": {
+      "r": 255,
+      "g": 82,
+      "b": 82,
+      "a": 255
+    },
+    "dark": {
+      "r": 18,
+      "g": 20,
+      "b": 22,
+      "a": 255
+    },
+    "textPrimary": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 255
+    },
+    "textSecondary": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 140
+    },
+    "textDisabled": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 60
+    },
+    "actionDefault": {
+      "r": 176,
+      "g": 178,
+      "b": 172,
+      "a": 255
+    },
+    "actionDisabled": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 66
+    },
+    "actionDisabledBackground": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 30
+    },
+    "background": {
+      "r": 30,
+      "g": 32,
+      "b": 35,
+      "a": 255
+    },
+    "backgroundGray": {
+      "r": 38,
+      "g": 41,
+      "b": 45,
+      "a": 255
+    },
+    "surface": {
+      "r": 43,
+      "g": 46,
+      "b": 50,
+      "a": 255
+    },
+    "drawerBackground": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "drawerText": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 160
+    },
+    "drawerIcon": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 230
+    },
+    "appbarBackground": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "appbarText": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 200
+    },
+    "linesDefault": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 28
+    },
+    "linesInputs": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 70
+    },
+    "tableLines": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 26
+    },
+    "tableStriped": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 14
+    },
+    "divider": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 26
+    },
+    "dividerLight": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 14
+    },
+    "consoleBackground": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "consoleForeground": {
+      "r": 214,
+      "g": 214,
+      "b": 206,
+      "a": 255
+    },
+    "consoleCursor": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 255
+    },
+    "consoleSelection": {
+      "r": 84,
+      "g": 40,
+      "b": 34,
+      "a": 255
+    },
+    "consoleBlack": {
+      "r": 0,
+      "g": 0,
+      "b": 0,
+      "a": 255
+    },
+    "consoleRed": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 255
+    },
+    "consoleGreen": {
+      "r": 122,
+      "g": 158,
+      "b": 96,
+      "a": 255
+    },
+    "consoleYellow": {
+      "r": 208,
+      "g": 178,
+      "b": 88,
+      "a": 255
+    },
+    "consoleBlue": {
+      "r": 108,
+      "g": 156,
+      "b": 188,
+      "a": 255
+    },
+    "consoleMagenta": {
+      "r": 170,
+      "g": 108,
+      "b": 148,
+      "a": 255
+    },
+    "consoleCyan": {
+      "r": 108,
+      "g": 176,
+      "b": 176,
+      "a": 255
+    },
+    "consoleWhite": {
+      "r": 229,
+      "g": 229,
+      "b": 222,
+      "a": 255
+    },
+    "white": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "primaryContrastText": {
+      "r": 255,
+      "g": 255,
+      "b": 255,
+      "a": 255
+    },
+    "secondary": {
+      "r": 176,
+      "g": 160,
+      "b": 107,
+      "a": 255
+    },
+    "secondaryContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "tertiary": {
+      "r": 122,
+      "g": 132,
+      "b": 120,
+      "a": 255
+    },
+    "tertiaryContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "infoContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "successContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "warningContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "errorContrastText": {
+      "r": 22,
+      "g": 24,
+      "b": 26,
+      "a": 255
+    },
+    "darkContrastText": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 255
+    },
+    "tableHover": {
+      "r": 204,
+      "g": 67,
+      "b": 49,
+      "a": 26
+    },
+    "skeleton": {
+      "r": 232,
+      "g": 234,
+      "b": 227,
+      "a": 24
+    },
+    "primaryDarken": "rgb(163,54,39)",
+    "primaryLighten": "rgb(214,105,90)",
+    "secondaryDarken": "rgb(140,127,84)",
+    "secondaryLighten": "rgb(198,185,142)",
+    "tertiaryDarken": "rgb(98,106,96)",
+    "tertiaryLighten": "rgb(150,158,148)",
+    "infoDarken": "rgb(84,128,158)",
+    "infoLighten": "rgb(140,182,212)",
+    "successDarken": "rgb(96,128,74)",
+    "successLighten": "rgb(150,186,124)",
+    "warningDarken": "rgb(172,130,44)",
+    "warningLighten": "rgb(224,188,104)",
+    "errorDarken": "rgb(214,58,58)",
+    "errorLighten": "rgb(255,130,130)",
+    "borderOpacity": 1,
+    "hoverOpacity": 0.07,
+    "rippleOpacity": 0.1,
+    "rippleOpacitySecondary": 0.2,
+    "grayDefault": "#9E9C94",
+    "grayLight": "#BDBBB2",
+    "grayLighter": "#E0DED6",
+    "grayDark": "#75736B",
+    "grayDarker": "#61605A",
+    "overlayDark": "rgba(18,20,22,0.6)",
+    "overlayLight": "rgba(232,234,227,0.4980392156862745)"
+  },
+  "layoutProperties": {
+    "defaultBorderRadius": "3px",
+    "drawerMiniWidthLeft": "56px",
+    "drawerMiniWidthRight": "56px",
+    "drawerWidthLeft": "256px",
+    "drawerWidthRight": "240px",
+    "appbarHeight": "64px"
+  },
+  "mainContentSettings": {
+    "extraClass": "mt-4 mb-12 pa-2",
+    "extraClassWithBanners": "mt-n2 mb-12 pa-2",
+    "maxWidth": "ExtraLarge"
+  },
+  "navMenuSettings": {
+    "showLogo": true,
+    "enableLogoFilter": false,
+    "elevation": 0,
+    "clipMode": "Never",
+    "variant": "Mini"
+  },
+  "topBarSettings": {
+    "showBreadcrumbs": true,
+    "dense": false,
+    "elevation": 0
+  },
+  "bottomBarSettings": {
+    "enabled": true,
+    "elevation": 0,
+    "showPoweredBy": true,
+    "showVersion": true,
+    "iconUrl": "/img/logos/ghosts-of-battle.png"
+  },
+  "advancedSettings": {},
+  "loginSettings": {
+    "backgroundOverlayOpacity": 0.72,
+    "showFooter": true
+  },
+  "createdDate": "0001-01-01T00:00:00"
+}
